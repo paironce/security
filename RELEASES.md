@@ -6,6 +6,7 @@ each paironce.com version, also when their content did not change.
 
 | Date | paironce.com | @paironce/core | Notes |
 | --- | --- | --- | --- |
+| 2026-12-07 | 2.35.10 | [v2.35.10](https://github.com/paironce/core/releases/tag/v2.35.10) | The failure-reason counts are finer: the receiving device busy, sent but not confirmed in time, and arrived damaged are now their own reasons, and the data and privacy notice lists all nine in 13 languages. The Pro page no longer carries a hidden "not on sale" line in its text, and a failed settings read now says "try again later" instead of "not available". Core code unchanged. |
 | 2026-12-03 | 2.35.9 | [v2.35.9](https://github.com/paironce/core/releases/tag/v2.35.9) | When a sent file fails, the page also counts why, as one reason from a fixed list (declined, no answer, connection lost, over a size or relay limit, could not be read, other) with nothing else attached; the data and privacy notice says so in all 13 languages. Core code unchanged. |
 | 2026-12-03 | 2.35.8 | [v2.35.8](https://github.com/paironce/core/releases/tag/v2.35.8) | Three new English guides: where AirDrop, Quick Share and other received files go, sending a large video from an iPhone, and moving voice memos from an iPhone to a computer. Core code unchanged. |
 | 2026-11-22 | 2.35.7 | [v2.35.7](https://github.com/paironce/core/releases/tag/v2.35.7) | The home page title says what PairOnce does: send files from phone to computer, free, no app, in all 13 languages. Core code unchanged. |
